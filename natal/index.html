@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Um presente para a Rosa</title>
+<meta property="og:title" content="Um presente para a Rosa"><meta property="og:description" content="Toca para abrir.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;1,500&family=Inter:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;min-height:100%;background:linear-gradient(#0d2233,#1c4152 70%);color:#fff;font:17px/1.5 Inter,system-ui,sans-serif;overflow-x:hidden}
+#cena{position:relative;min-height:max(100%,610px);display:flex;flex-direction:column;align-items:center;overflow:hidden;padding:clamp(28px,6vh,60px) 18px 24px;text-align:center}
+#fundo{position:absolute;inset:0;width:100%;height:100%}
+#neve{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
+h1{position:relative;font:600 clamp(32px,8vw,50px)/1.1 Lora,Georgia,serif;margin:0;text-wrap:balance}
+#dica{position:relative;margin:12px 0 0;color:#dcebef}
+#caixa{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);width:min(300px,74vw);padding:0;border:0;background:none;cursor:pointer;z-index:2;-webkit-tap-highlight-color:transparent}
+#caixa svg{display:block;width:100%;overflow:visible}
+#caixa:focus-visible{outline:3px solid #ffd76a;outline-offset:10px;border-radius:10px}
+#caixa:not(.on){animation:mexe 3s 1.2s infinite}
+@keyframes mexe{0%,72%,100%{rotate:0deg}78%{rotate:-3deg}84%{rotate:3deg}90%{rotate:-2deg}95%{rotate:1deg}}
+#tampa{transition:transform 1s cubic-bezier(.2,.9,.3,1),opacity .5s .7s;transform-box:fill-box;transform-origin:50% 100%}
+.on #tampa{transform:translate(70px,-330px) rotate(50deg);opacity:0}
+#luz{opacity:0;transition:opacity .9s .25s}.on #luz{opacity:1}
+.lv{transform:translateY(95px);transition:transform .9s .3s cubic-bezier(.2,1.3,.4,1)}.on .lv{transform:none}
+#carta{position:relative;z-index:3;margin-top:4px;width:min(440px,100%);background:#fffaf0;color:#3a1518;border-radius:10px;padding:26px 24px;box-shadow:0 18px 44px #0007;visibility:hidden;opacity:0;transform:translateY(120px) scale(.7);transition:opacity .6s .7s,transform .9s .7s cubic-bezier(.2,1.1,.4,1),visibility 0s .7s}
+.ab #carta{visibility:visible;opacity:1;transform:none}
+.ab .antes{display:none}
+#carta h2{font:600 clamp(26px,6.5vw,34px)/1.15 Lora,Georgia,serif;margin:0 0 10px}
+#carta:focus{outline:0}#carta p{margin:0 0 14px}#carta .as{font:italic 500 1.15rem Lora,Georgia,serif;margin:18px 0 0}
+#carta a{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:6px;background:#c4141d;color:#fff;font-weight:700;text-decoration:none}
+#carta a:focus-visible{outline:3px solid #1c4152;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<main id="cena">
+<svg id="fundo" viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<circle cx="300" cy="330" r="26" fill="#fbf0cf"/>
+<path d="M-200 500Q-40 400 120 470T400 440T640 480V800H-200Z" fill="#2c5a68"/>
+<path d="M-200 560Q0 490 200 540T640 520V800H-200Z" fill="#e4eef0"/>
+<g id="arv"></g>
+<path d="M-200 660Q120 610 640 670V800H-200Z" fill="#f7fbfb"/></svg>
+<h1 class="antes">Rosa, tem um presente aqui para ti</h1><p id="dica" class="antes">Toca na caixa para abrir.</p>
+<section id="carta" tabindex="-1" aria-live="polite"><h2>Feliz Natal, Rosa</h2>
+<p>Tu juntaste livros por anos. Eu juntei todos eles numa estante só, para caber na tua mão.</p><p>Este é o Netlivros. É nosso.</p>
+<a href="../rosa/">Entrar no Netlivros</a><p class="as">Com amor, Everton</p></section>
+<button id="caixa" aria-label="Abrir o presente"><svg viewBox="0 0 300 270" aria-hidden="true">
+<defs><linearGradient id="g" x2="1"><stop stop-color="#d81f2a"/><stop offset="1" stop-color="#9c0f1b"/></linearGradient><linearGradient id="o" x2="1"><stop stop-color="#ffe08a"/><stop offset="1" stop-color="#d9a02c"/></linearGradient>
+<radialGradient id="r" cx=".5" cy="1" r="1"><stop stop-color="#ffe9a8" stop-opacity=".95"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient><clipPath id="k"><path d="M0-200H300V262H0Z"/></clipPath></defs>
+<ellipse cx="156" cy="262" rx="146" ry="12" fill="#5e7f88" opacity=".5"/>
+<path id="luz" d="M40 122L-30-60H330L260 122Z" fill="url(#r)"/>
+<g clip-path="url(#k)"><g class="lv"><g transform="rotate(-9 90 120)"><rect x="62" y="48" width="46" height="130" rx="3" fill="#1f5a4a"/><path d="M62 62h46M62 72h46" stroke="#ffe08a" stroke-width="3"/></g><rect x="122" y="30" width="54" height="150" rx="3" fill="#26456b"/><path d="M122 46h54M122 56h54" stroke="#ffe08a" stroke-width="3"/><g transform="rotate(8 210 120)"><rect x="188" y="52" width="44" height="130" rx="3" fill="#c98a1b"/><path d="M188 66h44M188 76h44" stroke="#fffaf0" stroke-width="3"/></g></g></g>
+<rect x="28" y="118" width="244" height="144" rx="5" fill="url(#g)"/><rect x="28" y="118" width="244" height="14" fill="#6f0a13" opacity=".5"/><rect x="130" y="118" width="40" height="144" fill="url(#o)"/>
+<g id="tampa"><rect x="16" y="82" width="268" height="44" rx="6" fill="#e32a35"/><rect x="16" y="116" width="268" height="10" rx="4" fill="#a5121d"/><rect x="130" y="82" width="40" height="44" fill="url(#o)"/>
+<path d="M150 82C110 20 50 22 62 56C70 80 118 84 150 82Z" fill="url(#o)"/><path d="M150 82C190 20 250 22 238 56C230 80 182 84 150 82Z" fill="#eab94a"/><path d="M146 78C120 48 84 42 82 56C82 68 118 78 146 78ZM154 78C180 48 216 42 218 56C218 68 182 78 154 78Z" fill="#a87415"/><rect x="134" y="62" width="32" height="26" rx="9" fill="#ffe08a"/></g></svg></button>
+<canvas id="neve" aria-hidden="true"></canvas></main>
+<script>{
+const $=i=>document.getElementById(i),cena=$('cena'),c=$('neve'),x=c.getContext('2d'),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pin=(X,Y,s)=>`<g transform="translate(${X} ${Y}) scale(${s})"><rect x="-7" y="-14" width="14" height="22" fill="#4a2a1c"/>${[[0,62],[-42,50],[-80,37]].map(([y,w])=>`<path d="M0 ${y-78}L${w} ${y-10}Q0 ${y+6} ${-w} ${y-10}Z" fill="#1d5b46"/><path d="M0 ${y-78}L${w} ${y-10}Q${w/2} ${y} 0 ${y-3}Z" fill="#123f33"/><path d="M0 ${y-78}L${w*.3} ${y-57}Q0 ${y-46} ${-w*.3} ${y-57}Z" fill="#f4fafa"/>`).join('')}</g>`;
+$('arv').innerHTML=[[-60,600,1],[40,590,.9],[95,565,.6],[290,560,.6],[352,592,1],[450,600,1.1]].map(a=>pin(...a)).join('');
+let W,H;const tam=()=>{const d=Math.min(devicePixelRatio||1,2);W=cena.clientWidth;H=cena.clientHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)};
+const R=Math.random,fl=Array.from({length:60},()=>({x:R(),y:R(),r:1+R()*2.4,v:.0006+R()*.0012,f:R()*6}));let conf=[];
+const anda=t=>{x.clearRect(0,0,W,H);x.fillStyle='#ffffffd0';for(const p of fl){p.y=(p.y+p.v)%1;x.beginPath();x.arc(p.x*W+Math.sin(t/1400+p.f)*12,p.y*H,p.r,0,7);x.fill()}
+for(const p of conf){p.x+=p.a;p.y+=p.b;p.b+=.16;p.a*=.99;p.g+=.12;x.save();x.translate(p.x,p.y);x.rotate(p.g);x.fillStyle=p.c;x.fillRect(-4,-3,8,6*Math.cos(p.g));x.restore()}conf=conf.filter(p=>p.y<H+20);if(!calmo)requestAnimationFrame(anda)};
+const ro=new ResizeObserver(()=>{tam();if(calmo)anda(0)});ro.observe(cena);tam();requestAnimationFrame(anda);
+$('caixa').onclick=()=>{if(cena.classList.contains('ab'))return;const b=$('caixa');b.classList.add('on');cena.classList.add('ab');b.disabled=true;b.style.cursor='default';
+if(!calmo){const o=b.getBoundingClientRect(),q=cena.getBoundingClientRect(),C=['#ffe08a','#e32a35','#fff','#2f8f6c'];conf=Array.from({length:90},(_,i)=>({x:o.left-q.left+o.width/2,y:o.top-q.top+o.height*.4,a:(R()-.5)*9,b:-5-R()*9,g:R()*6,c:C[i%4]}))}
+setTimeout(()=>$('carta').focus({preventScroll:true}),900)};
+}</script></body></html>
